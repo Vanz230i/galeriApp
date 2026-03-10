@@ -1,0 +1,86 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer base {
+    body {
+        font-family: Tahoma, Verdana, Arial, sans-serif;
+        background-color: #c8d7e6;
+        background-image:
+            radial-gradient(circle at 12% 14%, #ffffff66 0, #ffffff00 36%),
+            linear-gradient(180deg, #d9e8f7 0%, #bdd0e4 45%, #a8bfd7 100%);
+    }
+}
+
+@layer components {
+    .retro-shell {
+        @apply mx-auto max-w-7xl p-4;
+    }
+
+    .retro-nav {
+        @apply sticky top-3 z-20 flex flex-col gap-3 box-xl border border-[#27496b] p-4 shadow-[0_14px_25px_rgba(0,0,0,0.28)] md:flex-row md:items-center md:justify-between;
+        background: linear-gradient(180deg, #3f79b2 0%, #2b5f93 52%, #214f7d 100%);
+    }
+
+    .retro-brand {
+        @apply text-lg font-bold tracking-wide text-white;
+        text-shadow: 0 1px 0 #173756;
+    }
+
+    .retro-nav-links {
+        @apply flex w-full flex-col gap-2 md:w-auto md:items-end;
+    }
+
+    .retro-nav-group {
+        @apply flex flex-wrap items-center gap-2;
+    }
+
+    .retro-user-badge {
+        @apply box-md border border-[#204b76] bg-[#eff5fc] px-3 py-2 text-sm font-semibold text-[#204b76];
+        white-space: nowrap;
+    }
+
+    .retro-link {
+        @apply box-md border border-[#12365a] px-3 py-2 text-sm font-semibold text-white transition;
+        background: linear-gradient(180deg, #4f8cc8 0%, #2d6297 100%);
+        box-shadow: inset 0 1px 0 #93bce0;
+        white-space: nowrap;
+    }
+
+    .retro-link:hover {
+        background: linear-gradient(180deg, #5d9ad7 0%, #346da4 100%);
+    }
+
+    .retro-link-alt {
+        @apply box-md border border-[#7a1a1a] px-3 py-2 text-sm font-semibold text-white transition;
+        background: linear-gradient(180deg, #e16363 0%, #b43e3e 100%);
+        box-shadow: inset 0 1px 0 #f4a1a1;
+        white-space: nowrap;
+    }
+
+    .retro-panel {
+        @apply mt-5 min-h-[calc(100vh-120px)] box-2xl border border-[#8ca3ba] p-5 md:p-6;
+        background: linear-gradient(180deg, #f8fbff 0%, #e5edf5 100%);
+        box-shadow: inset 0 1px 0 #ffffff, 0 10px 22px rgba(0, 0, 0, 0.2);
+    }
+
+    input,
+    select,
+    textarea {
+        border-color: #9fb2c7;
+        background-color: #fbfdff;
+        box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
+
+    table thead {
+        background: linear-gradient(180deg, #e7eef6 0%, #d3dfeb 100%);
+    }
+}
